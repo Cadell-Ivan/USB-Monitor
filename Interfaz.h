@@ -5,5 +5,6 @@
 void mostrarMenu();
 void mostrarSubmenu();
 int obtenerOpcion();
+void esperarRegreso();
 
 #endif

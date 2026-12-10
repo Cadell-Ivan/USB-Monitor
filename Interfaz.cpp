@@ -23,11 +23,25 @@ void mostrarMenu() {
 }
 
 void mostrarSubmenu() {
-    cout << "\n========== SUBMENU ==========\n";
-    cout << "1. Regresar al menu principal\n";
-    cout << "=============================\n";
+    cout << "\n========================================\n";
+    cout << "               SUBMENU                  \n";
+    cout << "========================================\n";
+    cout << "  0. Regresar al menu principal         \n";
+    cout << "========================================\n";
 }
+void esperarRegreso() {
+    int opcionSubmenu;
 
+    do {
+        mostrarSubmenu();
+        opcionSubmenu = obtenerOpcion();
+
+        if (opcionSubmenu != 0) {
+            cout << "Opcion no valida. Escribe 0 para regresar.\n";
+        }
+
+    } while (opcionSubmenu != 0);
+}
 int obtenerOpcion() {
     int opcion;
 
